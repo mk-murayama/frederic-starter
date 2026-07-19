@@ -1,0 +1,12 @@
+{
+  "name": "starter-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/unit/*.test.js"
+  },
+  "dependencies": { "@frederic/sdk": "1.1.0" },
+  "devDependencies": { "typescript": "6.0.3" }
+}

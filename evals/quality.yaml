@@ -1,0 +1,5 @@
+version: 1
+fixtures:
+  - fixtures/demo.json
+metric: exact_match
+threshold: 1.0

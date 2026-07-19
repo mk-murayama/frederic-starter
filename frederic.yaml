@@ -1,0 +1,24 @@
+schemaVersion: frederic.dev/v1
+kind: AppSource
+metadata:
+  name: starter-app
+  displayName: Starter App
+  description: Frederic Starter application
+runtime:
+  target: cloudflare-worker
+  sdk: "@frederic/sdk"
+  sdkVersion: "^1.1.0"
+  entrypoint: src/app.ts
+configuration:
+  schema: config/customer.schema.json
+quality:
+  tests:
+    - tests
+  evaluations:
+    - evals/quality.yaml
+operations:
+  healthPath: /healthz
+  readinessPath: /__frederic/readiness
+  runbook: docs/runbook.md
+productization:
+  customerSetupGuide: docs/customer-setup.md
